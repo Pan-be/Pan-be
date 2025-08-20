@@ -3,7 +3,7 @@ Hi there! 👋 I'm a frontend developer with experience in React, Redux, and Con
 
 I've also worked with external APIs and databases such as MySQL, MongoDB, and Firebase. Although I have an understanding of PHP, I'm currently learning TypeScript and Node.js to expand my skillset.
 
-Check out my portfolio website [here](https://pan-be.vercel.app) to see some of my projects.
+Check out my portfolio website [here](https://pan-be.com) to see some of my projects.
 
 Feel free to reach out to me if you're interested in working together or just want to say hi!
 

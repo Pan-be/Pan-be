@@ -1,7 +1,13 @@
 # About me
-Hi there! 👋 I'm a frontend developer with experience in React, Redux, and Context. I've built a project with Next.js and used various CSS frameworks and written CSS styles from scratch.
+Hi there! 👋  
 
-I've also worked with external APIs and databases such as MySQL, MongoDB, and Firebase. Although I have an understanding of PHP, I'm currently learning TypeScript and Node.js to expand my skillset.
+I'm a web developer focused primarily on development in PHP.
+
+I work with modern PHP practices, Docker-based environments, and Composer-driven applications. I build and refactor backend systems, integrate external APIs, and design database-driven solutions using MySQL and SQLite.
+
+I also have frontend experience with React and Next.js, along with modern CSS workflows (including SCSS).
+
+I care about clean architecture, maintainable code, and well-structured projects.
 
 Check out my portfolio website [here](https://pan-be.com) to see some of my projects.
 
